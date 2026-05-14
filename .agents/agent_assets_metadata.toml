@@ -1,0 +1,14 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "UJh88-QEbBSLD5YpXsjVr"
+uri = "file://scms-code.tar.gz"
+type = "unspecified"
+title = "SCMS Source Code"
+
+[[outputs]]
+id = "F5c14jKBEg1oqUWbr8u9-"
+uri = "file://scms-code.zip"
+type = "unspecified"
+title = "SCMS Source Code"
